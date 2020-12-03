@@ -9,3 +9,8 @@ Yleensä oikea sivurakenne on seuraava:
 3. Käyttöohje - miten ohjelmaa käytetään: riittävä ohjeistus käyttöliittymästä eri tilanteissa
 4. Vikatilanteet ja niiden korjaaminen - yleisimmät tilanteet, joissa käyttäjä voi itse tehdä jotain
 5. Ohjelman dokumentointi
+* Backend: tietokantojen rakenteet ja käyttöoikeudet, API-kutsut
+* Frontend: Käyttöliittymän komponentit autentikaation toteutus
+* Asiakasvaatimukset: ohjelman käyttämät ja tuottamat tiedot
+* Muut määrittely- ja suunnitteludokumentit: käsitetmallit, luokkakaaviot, käyttötapauskuvaukset (koulutöissä), algoritmien kuvaukset
+
